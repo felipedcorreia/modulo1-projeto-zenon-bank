@@ -47,7 +47,7 @@ public class Main {
 
         var fraudAnalyzer = new FraudAnalyzer(transactions);
         long fraudCount =  fraudAnalyzer.countFrauds();
-        IO.println("Total de fraudes" + fraudCount);
+        IO.println("Total de fraudes: " + fraudCount);
 
         //Imprima as 3 fraudes de maior valor (amount).
 
